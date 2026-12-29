@@ -1,1 +1,10 @@
-/data
+data/
+!data/
+data/*
+!data/README.md
+weights/
+.cache/
+.ipynb_checkpoints/
+.pytest_cache/
+__pycache__/
+.venv/
